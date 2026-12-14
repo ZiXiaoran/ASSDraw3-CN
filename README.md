@@ -10,7 +10,7 @@
 [![Release](https://img.shields.io/github/v/release/KerimDemirkaynak/assdraw?style=for-the-badge&color=8DDFCB&label=Release)](https://github.com/KerimDemirkaynak/assdraw/releases)
 [![Website](https://img.shields.io/badge/Website-assdraw-00215E?style=for-the-badge)](https://kerimdemirkaynak.github.io/assdraw/)
 
-[**English**](README.md) · [**Türkçe**](README.tr.md)
+[**English**](README.md) · [**Türkçe**](README.tr.md) · [**简体中文**](README.zh-CN.md)
 
 </div>
 

@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.25)
+﻿cmake_minimum_required(VERSION 3.25)
 
 project(assdraw VERSION 3.1.0 LANGUAGES CXX)
 
@@ -242,7 +242,7 @@ set_target_properties(
 
 install(TARGETS assdraw RUNTIME DESTINATION .)
 
-set(ASSDRAW_LANGUAGES tr fr de es zh_TW vi)
+set(ASSDRAW_LANGUAGES tr fr de es zh_TW zh_CN vi)
 set(ASSDRAW_MO_FILES)
 foreach(language IN LISTS ASSDRAW_LANGUAGES)
     set(mo "${CMAKE_CURRENT_BINARY_DIR}/locale/${language}/LC_MESSAGES/assdraw.mo")
